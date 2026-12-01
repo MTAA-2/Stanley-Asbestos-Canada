@@ -312,7 +312,7 @@ body {
 .footer-nav a { display: block; color: #000; text-decoration: none; margin-bottom: 8px; font-size: 15px; }
 .footer-nav a:hover { color: #000; }
 .disclaimer { border-top: 1px solid rgba(255, 255, 255, 0.15); padding-top: 22px; font-size: 13px; color: #000; }
-.footer-base { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; margin-top: 22px; font-size: 13px; color: #a8a8a8; }
+.footer-base { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; margin-top: 22px; font-size: 13px; color: #000; }
 .footer-legal a { color: #000; text-decoration: none; }
 .footer-legal .dot { margin: 0 8px; }
 
