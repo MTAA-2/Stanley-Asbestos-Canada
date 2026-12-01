@@ -304,7 +304,7 @@ body {
 
 /* ---------- Footer ---------- */
 
-.site-footer { background: #bfbfbf; color: #000; padding: 56px 0 32px; }
+.site-footer { background: #ebd6c8; color: #000; padding: 56px 0 32px; }
 .footer-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; margin-bottom: 36px; }
 .footer-heading { color: #000; font-size: 16px; margin: 0 0 12px; }
 .footer-text { margin: 0 0 12px; font-size: 15px; }
